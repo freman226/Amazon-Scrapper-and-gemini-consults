@@ -8,7 +8,6 @@ Este proyecto permite:
 ## Requisitos
 
 - Node.js >= 18
-- Python (solo si usas el microservicio de Gemini en Python)
 - Una clave de API de Gemini (Google AI Studio)
 - Navegador Chromium (Playwright lo descarga automáticamente)
 
